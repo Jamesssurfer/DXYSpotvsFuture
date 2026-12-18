@@ -15,7 +15,7 @@
         <div class="max-w-full mx-auto px-4 py-8">
             <header class="mb-6 border-b border-gray-200 pb-4">
                 <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight">DXY Spot vs Synthetic Future Basis Tracker</h1>
-                <p class="text-sm text-gray-500 mt-2">Automated Execution Pipeline Log &mdash; Generated Live on 2026-12-17 08:06:44 &middot; sampled at the CME FX settlement instant (2:00 PM Chicago time, DST-aware &rarr; 3 AM SGT in summer / 4 AM SGT in winter) on both legs. The USD Index future is a synthetic construction from EUR/JPY/GBP/CAD/CHF futures vs spot &mdash; SEK excluded, weights rescaled (see the USD panel's note column).</p>
+                <p class="text-sm text-gray-500 mt-2">Automated Execution Pipeline Log &mdash; Generated Live on 2026-12-18 10:04:14 &middot; sampled at the CME FX settlement instant (2:00 PM Chicago time, DST-aware &rarr; 3 AM SGT in summer / 4 AM SGT in winter) on both legs. The USD Index future is a synthetic construction from EUR/JPY/GBP/CAD/CHF futures vs spot &mdash; SEK excluded, weights rescaled (see the USD panel's note column).</p>
             </header>
             <div class="mb-4"><button onclick="showAsset('USD')" id="btn-USD" class="px-4 py-2 rounded text-sm font-semibold mr-2 mb-2 bg-gray-800 text-white">USD Index (Synthetic)</button><button onclick="showAsset('EUR')" id="btn-EUR" class="px-4 py-2 rounded text-sm font-semibold mr-2 mb-2 bg-gray-200 text-gray-700">EUR/USD</button><button onclick="showAsset('JPY')" id="btn-JPY" class="px-4 py-2 rounded text-sm font-semibold mr-2 mb-2 bg-gray-200 text-gray-700">USD/JPY</button><button onclick="showAsset('GBP')" id="btn-GBP" class="px-4 py-2 rounded text-sm font-semibold mr-2 mb-2 bg-gray-200 text-gray-700">GBP/USD</button><button onclick="showAsset('CAD')" id="btn-CAD" class="px-4 py-2 rounded text-sm font-semibold mr-2 mb-2 bg-gray-200 text-gray-700">USD/CAD</button><button onclick="showAsset('CHF')" id="btn-CHF" class="px-4 py-2 rounded text-sm font-semibold mr-2 mb-2 bg-gray-200 text-gray-700">USD/CHF</button></div>
             
@@ -41,6 +41,21 @@
                         </thead>
                         <tbody class="divide-y divide-gray-200">
                             
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-14</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">105.5500</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.40%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.01</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">105.1147</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.15%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.44</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.412%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#1F4E78;color:#FFFFFF;font-weight:bold;">Carry Cheapening (Elevated)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.13</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">⚠️ CARRY REGIME SHIFT</td>
+        </tr>
+        
         <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
             <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-11</td>
             <td class="px-4 py-3 font-semibold whitespace-nowrap">105.1300</td>
@@ -277,7 +292,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.080%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#C00000;color:#FFFFFF;font-weight:bold;">Carry Richening (Elevated)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.04</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.04</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">⚠️ CARRY REGIME SHIFT</td>
         </tr>
         
@@ -476,21 +491,6 @@
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-10-29</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">101.8100</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.12%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.01</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">101.6440</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.08%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.17</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.163%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.03</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
                         </tbody>
                     </table>
                 </div>
@@ -519,6 +519,51 @@
                         </thead>
                         <tbody class="divide-y divide-gray-200">
                             
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-16</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0667</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.94%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0707</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.99%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.379%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-15</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0768</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.25%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0814</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.26%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.432%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#C00000;color:#FFFFFF;font-weight:bold;">Carry Richening (Elevated)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">⚠️ CARRY REGIME SHIFT</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-14</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0741</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.38%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0786</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.02%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.421%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#C00000;color:#FFFFFF;font-weight:bold;">Carry Richening (Elevated)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">⚠️ CARRY REGIME SHIFT</td>
+        </tr>
+        
         <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
             <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-11</td>
             <td class="px-4 py-3 font-semibold whitespace-nowrap">1.0781</td>
@@ -635,7 +680,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.056%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -665,7 +710,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.122%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -924,51 +969,6 @@
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-03</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.1190</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.00%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.1207</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.07%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.157%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-02</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.1190</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.21%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.1215</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.25%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.225%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-10-30</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.1167</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.02%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.1187</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.04%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.178%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
                         </tbody>
                     </table>
                 </div>
@@ -997,6 +997,51 @@
                         </thead>
                         <tbody class="divide-y divide-gray-200">
                             
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-16</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">162.1900</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.26%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.04</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">161.0176</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.27%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-1.17</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.723%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.32</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-15</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">161.7730</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.01%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.05</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">160.5781</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.01%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-1.19</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.739%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.32</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-14</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">161.7510</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.24%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.04</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">160.5652</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.26%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-1.19</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.733%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.33</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
         <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
             <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-11</td>
             <td class="px-4 py-3 font-semibold whitespace-nowrap">161.3690</td>
@@ -1143,7 +1188,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.157%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.07</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.07</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -1158,7 +1203,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.123%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.07</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.07</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -1188,7 +1233,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.170%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.07</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.07</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -1402,51 +1447,6 @@
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-03</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">158.7090</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.50%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.05</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">158.2404</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.57%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.47</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.295%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.06</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-02</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">157.9130</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.26%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.04</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">157.3440</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.31%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.57</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.360%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.05</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-10-30</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">157.5090</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.17%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.11</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">156.8627</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.33%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.65</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.410%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.05</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
                         </tbody>
                     </table>
                 </div>
@@ -1475,6 +1475,51 @@
                         </thead>
                         <tbody class="divide-y divide-gray-200">
                             
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-16</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2757</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.69%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2755</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.77%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.00</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.014%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-15</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2845</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.03%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2854</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.01%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.067%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-14</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2841</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.54%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2853</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.48%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.090%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
         <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
             <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-11</td>
             <td class="px-4 py-3 font-semibold whitespace-nowrap">1.2911</td>
@@ -1876,51 +1921,6 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.004%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-03</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.3412</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.03%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.3414</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.01%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.019%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-02</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.3408</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.12%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.3415</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.14%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.051%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-10-30</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.3392</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.18%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">1.3396</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.25%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-green-600">+0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">+0.027%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future > Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
@@ -2432,6 +2432,51 @@
                         <tbody class="divide-y divide-gray-200">
                             
         <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-16</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8729</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.62%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8636</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.68%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.01</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-1.066%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-15</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8675</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.11%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8577</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.12%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.01</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-1.128%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
+            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-14</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8666</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.42%</td>
+            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
+            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8567</td>
+            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.70%</td>
+            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.01</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-1.142%</td>
+            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Narrower)</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
+        </tr>
+        
+        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
             <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-12-11</td>
             <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8629</td>
             <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.37%</td>
@@ -2592,7 +2637,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.175%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -2637,7 +2682,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.169%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -2652,7 +2697,7 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.353%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">0.00</span></td>
+            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
         
@@ -2832,51 +2877,6 @@
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.418%</td>
             <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-03</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8208</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.34%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">+0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8171</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-green-600">+0.39%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.458%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-11-02</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8181</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.73%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8139</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.68%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.506%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#FCE4D6;color:#C65911;">Carry Drifting (Wider)</span></td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
-            <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
-        </tr>
-        
-        <tr class="hover:bg-gray-50 border-b border-gray-200 text-sm">
-            <td class="px-4 py-3 font-medium text-gray-900 whitespace-nowrap">2026-10-30</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8241</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.15%</td>
-            <td class="px-4 py-3 text-gray-600 whitespace-nowrap">-0.00</td>
-            <td class="px-4 py-3 font-semibold whitespace-nowrap">0.8195</td>
-            <td class="px-4 py-3 font-medium whitespace-nowrap text-red-600">-0.30%</td>
-            <td class="px-4 py-3 font-bold whitespace-nowrap text-red-600">-0.00</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">-0.550%</td>
-            <td class="px-4 py-3 text-gray-500 whitespace-nowrap">Structural: Future < Spot</td>
-            <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs whitespace-nowrap" style="background-color:#F2F2F2;color:#333333;">Normal Carry Range</span></td>
             <td class="px-4 py-3 text-center"><span class="px-3 py-1 rounded text-xs font-semibold whitespace-nowrap" style="background-color:#E2EFDA;color:#375623;">0.00</span></td>
             <td class="px-4 py-3 text-gray-500 font-medium whitespace-nowrap">Normal Trading</td>
         </tr>
